@@ -5,8 +5,9 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class StudentServiceTest {
     @Test
-    void testGetAttendance() {
+    void testGetCurrentSemAttendance() {
         StudentService service = new StudentService();
-        assertEquals("85%", service.getAttendance());
+        // This checks if the new method returns the correct value
+        assertEquals("78% (Running)", service.getCurrentSemAttendance());
     }
 }
